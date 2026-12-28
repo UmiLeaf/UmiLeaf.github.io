@@ -1,0 +1,53 @@
+{
+  "repoName": "Umilliya Tweaks",
+  "author": "@umilliya",
+  "tweaks": [
+    {
+      "id": "umilliya.duo.clean",
+      "name": "iPhone Duo Clean (All-in-One)",
+      "description": "Replaces the native right status bar with a clean iPhone Duo ring (live 1% battery, Wi-Fi, 4G/5G & Airplane).\n\nHow it works & setup:\n1. Run once -> Respring (hides the native right status bar system-wide via iOS 27 StatusBarOverrides.archive).\n2. After respring, run again -> the Duo ring appears instantly (no second respring needed).\nTo restore: toggle OFF -> Run -> Respring.\n\nЗаменяет родной правый статус-бар на чистый кружок iPhone Duo (живые 1% батареи, Wi-Fi, 4G/5G и Авиарежим).\n\nКак работает и как ставить:\n1. Запусти 1 раз -> Респринг (скроет родной правый статус-бар во всех приложениях через нативный архив iOS 27).\n2. После респринга запусти ещё раз -> кружок появится сразу (второй респринг не нужен).\nЧтобы вернуть сток: выключи твик -> Запусти -> Респринг.",
+      "version": "2.0.0",
+      "author": "@umilliya",
+      "symbol": "circle.circle.fill",
+      "compatibilityNote": "iOS 27+ (native StatusBarOverrides.archive + live hardware polling)",
+      "scriptURL": "https://umilliya.github.io/tweaks/duo_clean.js"
+    },
+    {
+      "id": "umilliya.duo.crackgate",
+      "name": "iPhone Duo Crackgate Status",
+      "description": "iPhone Duo status ring with exact 1% battery, Wi-Fi / 4G-5G / Airplane states, plus optional Crackgate OLED leak mask & flicker stripes (disabled by default).\n\nКольцо статуса iPhone Duo с точным 1% батареи, Wi-Fi / 4G-5G / Авиарежимом и опциональной OLED-маской Crackgate с мерцающими полосами (выключены по умолчанию).",
+      "version": "11.0.0",
+      "author": "@umilliya",
+      "symbol": "battery.100.bolt",
+      "scriptURL": "https://umilliya.github.io/tweaks/duo_crack_status.js"
+    },
+    {
+      "id": "umilliya.hide.statusbar",
+      "name": "Hide Native Status Bar",
+      "description": "System-wide native status bar hider for iOS 27+ (works across all apps via native NSKeyedArchiver StatusBarOverrides.archive). Hide right side, left side, or both.\n\nSetup: Run -> Respring once. To restore: toggle OFF -> Run -> Respring.\n\nСистемное скрытие родного статус-бара для iOS 27+ (работает во всех приложениях через нативный StatusBarOverrides.archive). Можно скрыть правую часть, левую или обе.\n\nУстановка: Запусти -> 1 респринг. Вернуть сток: выключи твик -> Запусти -> Респринг.",
+      "version": "6.0.0",
+      "author": "@umilliya",
+      "symbol": "eye.slash.fill",
+      "compatibilityNote": "iOS 27+ (clear Facet/Nugget overrides first if installed)",
+      "scriptURL": "https://umilliya.github.io/tweaks/hide_statusbar.js"
+    },
+    {
+      "id": "umilliya.boykisser.statusbar",
+      "name": "Boykisser StatusBar (UwU~ 🐾)",
+      "description": "Animated 4-frame Boykisser GPU sprite sitting right next to your status bar clock. Includes position, size, and animation speed sliders.\n\nАнимированный 4-кадровый Boykisser прямо рядом с часами в статус-баре. Есть слайдеры позиции, размера и скорости анимации.",
+      "version": "15.0.0",
+      "author": "@umilliya",
+      "symbol": "pawprint.fill",
+      "scriptURL": "https://umilliya.github.io/tweaks/boykisser_statusbar.js"
+    },
+    {
+      "id": "umilliya.island.image",
+      "name": "Dynamic Island Image Overlay",
+      "description": "Places any custom image (URL, local path, or base64) cropped cleanly inside your Dynamic Island pill with independent X/Y/W/H sliders.\n\nСтавит любую картинку (URL, локальный путь или base64) аккуратно внутрь капсулы Dynamic Island с отдельными слайдерами X/Y/W/H.",
+      "version": "2.0.0",
+      "author": "@umilliya",
+      "symbol": "photo.on.rectangle.angled",
+      "scriptURL": "https://umilliya.github.io/tweaks/island_image.js"
+    }
+  ]
+}
