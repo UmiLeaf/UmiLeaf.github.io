@@ -10,7 +10,7 @@
       "author": "@umilliya",
       "symbol": "circle.circle.fill",
       "compatibilityNote": "iOS 27+ (native StatusBarOverrides.archive + live hardware polling)",
-      "scriptURL": "https://umilliya.github.io/tweaks/duo_clean.js"
+      "scriptURL": "https://umileaf.github.io/tweaks/duo_clean.js"
     },
     {
       "id": "umilliya.duo.crackgate",
@@ -19,7 +19,7 @@
       "version": "11.0.0",
       "author": "@umilliya",
       "symbol": "battery.100.bolt",
-      "scriptURL": "https://umilliya.github.io/tweaks/duo_crack_status.js"
+      "scriptURL": "https://umileaf.github.io/tweaks/duo_crack_status.js"
     },
     {
       "id": "umilliya.hide.statusbar",
@@ -29,7 +29,7 @@
       "author": "@umilliya",
       "symbol": "eye.slash.fill",
       "compatibilityNote": "iOS 27+ (clear Facet/Nugget overrides first if installed)",
-      "scriptURL": "https://umilliya.github.io/tweaks/hide_statusbar.js"
+      "scriptURL": "https://umileaf.github.io/tweaks/hide_statusbar.js"
     },
     {
       "id": "umilliya.boykisser.statusbar",
@@ -38,7 +38,7 @@
       "version": "15.0.0",
       "author": "@umilliya",
       "symbol": "pawprint.fill",
-      "scriptURL": "https://umilliya.github.io/tweaks/boykisser_statusbar.js"
+      "scriptURL": "https://umileaf.github.io/tweaks/boykisser_statusbar.js"
     },
     {
       "id": "umilliya.island.image",
@@ -47,7 +47,7 @@
       "version": "2.0.0",
       "author": "@umilliya",
       "symbol": "photo.on.rectangle.angled",
-      "scriptURL": "https://umilliya.github.io/tweaks/island_image.js"
+      "scriptURL": "https://umileaf.github.io/tweaks/island_image.js"
     }
   ]
 }

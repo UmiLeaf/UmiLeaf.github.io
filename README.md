@@ -2,7 +2,7 @@
 
 **Repo URL:**
 ```
-https://umilliya.github.io/repotweaks.json
+https://umileaf.github.io/repotweaks.json
 ```
 
 ## Tweaks / Твики
