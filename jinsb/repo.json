@@ -1,0 +1,19 @@
+{
+ "name": "UmiLeaf jinsb",
+ "description": "Custom iOS 27 tweaks by @umilliya (OriginOS Atomic Island & more).",
+ "packages": [
+  {
+   "id": "com.umileaf.atomicisland",
+   "name": "Atomic Island",
+   "version": "1.0.0",
+   "author": "@umilliya",
+   "description": "OriginOS 7 Atomic Island music player with live Monet-colored flowing background wave, wavy progress bar, and Dynamic Island visualizer.",
+   "section": "Music & Island",
+   "only": "bar",
+   "file": "packages/com.umileaf.atomicisland-1.0.0.json",
+   "sha256": "a83ecc0394d8b24c5af7fa34efd3a7a35cafa304d5270ce0e270acdc930e6187",
+   "icon": "icons/com.umileaf.atomicisland.png"
+  }
+ ],
+ "icon": "icon.png"
+}
