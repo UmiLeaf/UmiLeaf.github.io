@@ -5,13 +5,13 @@
   {
    "id": "com.umileaf.atomicisland",
    "name": "Atomic Island",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": "@umilliya",
-   "description": "OriginOS 7 Atomic Island music player with live Monet-colored flowing background wave, wavy progress bar, and Dynamic Island visualizer.",
+   "description": "OriginOS 7 Atomic Island music player with live Monet-colored diffused background wave, real Now Playing title/artist/cover, wavy progress bar, and Dynamic Island visualizer.",
    "section": "Music & Island",
    "only": "bar",
-   "file": "packages/com.umileaf.atomicisland-1.0.0.json",
-   "sha256": "a83ecc0394d8b24c5af7fa34efd3a7a35cafa304d5270ce0e270acdc930e6187",
+   "file": "packages/com.umileaf.atomicisland-1.0.1.json",
+   "sha256": "37342878a156139f8a028932082557910c4a365494ba445d6ead207727455b6f",
    "icon": "icons/com.umileaf.atomicisland.png"
   }
  ],
